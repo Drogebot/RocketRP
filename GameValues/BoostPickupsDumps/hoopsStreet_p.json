@@ -153,7 +153,7 @@
             "Z": 63.999992
         },
         "CollisionHeight": 64,
-        "CollisionRadius": 96
+        "CollisionRadius": 128
     },
     {
         "Name": "hoopsStreet_p.TheWorld:PersistentLevel.VehiclePickup_Boost_TA_50",

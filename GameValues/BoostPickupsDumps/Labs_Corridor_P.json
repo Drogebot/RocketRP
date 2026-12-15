@@ -62,7 +62,7 @@
             "Z": 64
         },
         "CollisionHeight": 64,
-        "CollisionRadius": 96
+        "CollisionRadius": 128
     },
     {
         "Name": "Labs_Corridor_P.TheWorld:PersistentLevel.VehiclePickup_Boost_TA_63",
@@ -75,7 +75,7 @@
             "Z": 64
         },
         "CollisionHeight": 64,
-        "CollisionRadius": 96
+        "CollisionRadius": 128
     },
     {
         "Name": "Labs_Corridor_P.TheWorld:PersistentLevel.VehiclePickup_Boost_TA_64",
@@ -88,7 +88,7 @@
             "Z": 64
         },
         "CollisionHeight": 64,
-        "CollisionRadius": 96
+        "CollisionRadius": 128
     },
     {
         "Name": "Labs_Corridor_P.TheWorld:PersistentLevel.VehiclePickup_Boost_TA_65",
@@ -101,7 +101,7 @@
             "Z": 64
         },
         "CollisionHeight": 64,
-        "CollisionRadius": 96
+        "CollisionRadius": 128
     },
     {
         "Name": "Labs_Corridor_P.TheWorld:PersistentLevel.VehiclePickup_Boost_TA_66",
@@ -114,7 +114,7 @@
             "Z": 64
         },
         "CollisionHeight": 64,
-        "CollisionRadius": 96
+        "CollisionRadius": 128
     },
     {
         "Name": "Labs_Corridor_P.TheWorld:PersistentLevel.VehiclePickup_Boost_TA_67",
@@ -127,7 +127,7 @@
             "Z": 64
         },
         "CollisionHeight": 64,
-        "CollisionRadius": 96
+        "CollisionRadius": 128
     },
     {
         "Name": "Labs_Corridor_P.TheWorld:PersistentLevel.VehiclePickup_Boost_TA_68",
@@ -140,7 +140,7 @@
             "Z": 64
         },
         "CollisionHeight": 64,
-        "CollisionRadius": 96
+        "CollisionRadius": 128
     },
     {
         "Name": "Labs_Corridor_P.TheWorld:PersistentLevel.VehiclePickup_Boost_TA_69",
@@ -153,7 +153,7 @@
             "Z": 64
         },
         "CollisionHeight": 64,
-        "CollisionRadius": 96
+        "CollisionRadius": 128
     },
     {
         "Name": "Labs_Corridor_P.TheWorld:PersistentLevel.VehiclePickup_Boost_TA_70",
@@ -166,7 +166,7 @@
             "Z": 64
         },
         "CollisionHeight": 64,
-        "CollisionRadius": 96
+        "CollisionRadius": 128
     },
     {
         "Name": "Labs_Corridor_P.TheWorld:PersistentLevel.VehiclePickup_Boost_TA_71",
@@ -179,7 +179,7 @@
             "Z": 64
         },
         "CollisionHeight": 64,
-        "CollisionRadius": 96
+        "CollisionRadius": 128
     },
     {
         "Name": "Labs_Corridor_P.TheWorld:PersistentLevel.VehiclePickup_Boost_TA_72",
@@ -192,7 +192,7 @@
             "Z": 64
         },
         "CollisionHeight": 64,
-        "CollisionRadius": 96
+        "CollisionRadius": 128
     },
     {
         "Name": "Labs_Corridor_P.TheWorld:PersistentLevel.VehiclePickup_Boost_TA_73",
@@ -205,7 +205,7 @@
             "Z": 64
         },
         "CollisionHeight": 64,
-        "CollisionRadius": 96
+        "CollisionRadius": 128
     },
     {
         "Name": "Labs_Corridor_P.TheWorld:PersistentLevel.VehiclePickup_Boost_TA_74",
@@ -218,7 +218,7 @@
             "Z": 64
         },
         "CollisionHeight": 64,
-        "CollisionRadius": 96
+        "CollisionRadius": 128
     },
     {
         "Name": "Labs_Corridor_P.TheWorld:PersistentLevel.VehiclePickup_Boost_TA_75",
@@ -231,7 +231,7 @@
             "Z": 64
         },
         "CollisionHeight": 64,
-        "CollisionRadius": 96
+        "CollisionRadius": 128
     },
     {
         "Name": "Labs_Corridor_P.TheWorld:PersistentLevel.VehiclePickup_Boost_TA_76",
@@ -244,7 +244,7 @@
             "Z": 64
         },
         "CollisionHeight": 64,
-        "CollisionRadius": 96
+        "CollisionRadius": 128
     },
     {
         "Name": "Labs_Corridor_P.TheWorld:PersistentLevel.VehiclePickup_Boost_TA_77",
@@ -257,7 +257,7 @@
             "Z": 64
         },
         "CollisionHeight": 64,
-        "CollisionRadius": 96
+        "CollisionRadius": 128
     },
     {
         "Name": "Labs_Corridor_P.TheWorld:PersistentLevel.VehiclePickup_Boost_TA_78",
@@ -270,7 +270,7 @@
             "Z": 64
         },
         "CollisionHeight": 64,
-        "CollisionRadius": 96
+        "CollisionRadius": 128
     },
     {
         "Name": "Labs_Corridor_P.TheWorld:PersistentLevel.VehiclePickup_Boost_TA_79",
@@ -283,7 +283,7 @@
             "Z": 64
         },
         "CollisionHeight": 64,
-        "CollisionRadius": 96
+        "CollisionRadius": 128
     },
     {
         "Name": "Labs_Corridor_P.TheWorld:PersistentLevel.VehiclePickup_Boost_TA_80",
@@ -348,7 +348,7 @@
             "Z": 64
         },
         "CollisionHeight": 64,
-        "CollisionRadius": 96
+        "CollisionRadius": 128
     },
     {
         "Name": "Labs_Corridor_P.TheWorld:PersistentLevel.VehiclePickup_Boost_TA_85",
@@ -361,7 +361,7 @@
             "Z": 64
         },
         "CollisionHeight": 64,
-        "CollisionRadius": 96
+        "CollisionRadius": 128
     },
     {
         "Name": "Labs_Corridor_P.TheWorld:PersistentLevel.VehiclePickup_Boost_TA_86",
@@ -400,7 +400,7 @@
             "Z": 64
         },
         "CollisionHeight": 64,
-        "CollisionRadius": 96
+        "CollisionRadius": 128
     },
     {
         "Name": "Labs_Corridor_P.TheWorld:PersistentLevel.VehiclePickup_Boost_TA_89",
@@ -413,7 +413,7 @@
             "Z": 64
         },
         "CollisionHeight": 64,
-        "CollisionRadius": 96
+        "CollisionRadius": 128
     },
     {
         "Name": "Labs_Corridor_P.TheWorld:PersistentLevel.VehiclePickup_Boost_TA_90",
@@ -426,7 +426,7 @@
             "Z": 64
         },
         "CollisionHeight": 64,
-        "CollisionRadius": 96
+        "CollisionRadius": 128
     },
     {
         "Name": "Labs_Corridor_P.TheWorld:PersistentLevel.VehiclePickup_Boost_TA_91",
@@ -439,7 +439,7 @@
             "Z": 64
         },
         "CollisionHeight": 64,
-        "CollisionRadius": 96
+        "CollisionRadius": 128
     },
     {
         "Name": "Labs_Corridor_P.TheWorld:PersistentLevel.VehiclePickup_Boost_TA_92",
@@ -452,7 +452,7 @@
             "Z": 64
         },
         "CollisionHeight": 64,
-        "CollisionRadius": 96
+        "CollisionRadius": 128
     },
     {
         "Name": "Labs_Corridor_P.TheWorld:PersistentLevel.VehiclePickup_Boost_TA_93",
@@ -465,7 +465,7 @@
             "Z": 64
         },
         "CollisionHeight": 64,
-        "CollisionRadius": 96
+        "CollisionRadius": 128
     },
     {
         "Name": "Labs_Corridor_P.TheWorld:PersistentLevel.VehiclePickup_Boost_TA_94",
@@ -478,7 +478,7 @@
             "Z": 64
         },
         "CollisionHeight": 64,
-        "CollisionRadius": 96
+        "CollisionRadius": 128
     },
     {
         "Name": "Labs_Corridor_P.TheWorld:PersistentLevel.VehiclePickup_Boost_TA_95",
@@ -491,6 +491,6 @@
             "Z": 64
         },
         "CollisionHeight": 64,
-        "CollisionRadius": 96
+        "CollisionRadius": 128
     }
 ]
