@@ -256,6 +256,9 @@ namespace RocketRP
 				case "Archetypes.SpecialPickups.SpecialPickup_BallFreeze":
 				case "Archetypes.SpecialPickups.BM.SpecialPickup_BallFreeze_BM":
 				case "Archetypes.Mutators.SubRules.ItemsMode_RPS:DispenserArchetype.ItemPool.Obj_2":
+				case "Archetypes.Mutators.SubRules.ItemsMode_RPS:DispenserArchetype.ItemPool.Obj_4":
+				case "Archetypes.Mutators.SubRules.ItemsMode_KnucklePuck:DispenserArchetype.ItemPool.Obj_2":
+				case "Archetypes.Mutators.SubRules.ItemsMode_KnucklePuck:DispenserArchetype.ItemPool.Obj_3":
 					return classNetCacheByName["TAGame.SpecialPickup_BallFreeze_TA"];
 				case "Archetypes.SpecialPickups.SpecialPickup_BoostOverride":
 				case "Archetypes.SpecialPickups.BM.SpecialPickup_BoostOverride_BM":
@@ -269,9 +272,12 @@ namespace RocketRP
 				case "Archetypes.SpecialPickups.BM.SpecialPickup_CarSpring_BM":
 				case "Archetypes.Mutators.SubRules.ItemsMode_RPS:DispenserArchetype.ItemPool.Obj":
 				case "Archetypes.Mutators.SubRules.ItemsMode_RPS:DispenserArchetype.ItemPool.Obj_1":
+				case "Archetypes.Mutators.SubRules.ItemsMode_KnucklePuck:DispenserArchetype.ItemPool.Obj":
 					return classNetCacheByName["TAGame.SpecialPickup_BallCarSpring_TA"];
 				case "Archetypes.SpecialPickups.SpecialPickup_StrongHit":
 				case "Archetypes.SpecialPickups.BM.SpecialPickup_StrongHit_BM":
+				case "Archetypes.Mutators.SubRules.ItemsMode_KnucklePuck:DispenserArchetype.ItemPool.Obj_0":
+				case "Archetypes.Mutators.SubRules.ItemsMode_KnucklePuck:DispenserArchetype.ItemPool.Obj_1":
 					return classNetCacheByName["TAGame.SpecialPickup_HitForce_TA"];
 				case "Archetypes.SpecialPickups.SpecialPickup_Batarang":
 					return classNetCacheByName["TAGame.SpecialPickup_Batarang_TA"];

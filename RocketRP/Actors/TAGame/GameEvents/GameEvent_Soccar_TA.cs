@@ -7,11 +7,14 @@ namespace RocketRP.Actors.TAGame
 {
 	public class GameEvent_Soccar_TA : GameEvent_Team_TA
 	{
+		public int MatchPointTeam { get; set; }
+		public int MercyGoalDifference { get; set; }
 		public HonorDuelChallenge AcceptedHonorDuel { get; set; }
 		public ObjectTarget<ClassObject> ReplicatedStatEvent { get; set; }
 		public ObjectTarget<ClassObject> SubRulesArchetype { get; set; }
 		public int RoundNum { get; set; }
 		public ObjectTarget<PRI_TA> MVP { get; set; }
+		public EMatchEndReason MatchEndReason { get; set; }
 		public EConnectionQualityState ReplicatedServerPerformanceState { get; set; }
 		public byte ReplicatedScoredOnTeam { get; set; }
 		public ETieBreakDecision TieBreakDecision { get; set; }

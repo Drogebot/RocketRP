@@ -111,6 +111,7 @@
 		TwistedMinds = 80,
 		Wildcard,
 		MIBR,
+		WolvesEsports,
 		MAX,
 	}
 }
